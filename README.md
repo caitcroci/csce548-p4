@@ -46,7 +46,7 @@ Each should return a JSON list of records from your database.
 
 ---
 
-## Step 10: Test POST and PUT with Postman
+##Test POST and PUT with Postman
 
 Download Postman free at https://www.postman.com/downloads
 
